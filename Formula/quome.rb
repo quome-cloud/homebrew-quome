@@ -1,17 +1,17 @@
 class Quome < Formula
   desc "CLI for the Quome platform"
   homepage "https://github.com/quome-cloud/quome-cli"
-  version "0.2.62"
+  version "0.2.63"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/quome-cloud/quome-cli/releases/download/v0.2.62/quome-darwin-arm64.tar.gz"
-      sha256 "5d94b55cf297bc0c10ae0479e5628fff37e44e11b69d3eabab18600c0a30747e"
+      url "https://github.com/quome-cloud/quome-cli/releases/download/v0.2.63/quome-darwin-arm64.tar.gz"
+      sha256 "480f0d56ba65c442dcbc0e656ec7af3f58b45ba4b7f4ea400f7ea5f842b3bb26"
     end
     on_intel do
-      url "https://github.com/quome-cloud/quome-cli/releases/download/v0.2.62/quome-darwin-x64.tar.gz"
-      sha256 "ac4707677cfbff38c833a3c29910b89703e6bbd904aa166cd112efaad059420e"
+      url "https://github.com/quome-cloud/quome-cli/releases/download/v0.2.63/quome-darwin-x64.tar.gz"
+      sha256 "f925258ebe80c3a994eae3211fc397921fd3a2fd9ea6350028194e5a609fe459"
     end
   end
 
